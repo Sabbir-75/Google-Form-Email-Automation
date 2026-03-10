@@ -4,7 +4,7 @@ This project demonstrates a simple yet useful automation built using Zapier.
 
 Whenever someone submits a response through a Google Form, an email notification is automatically sent using Gmail. This helps in instantly receiving form submissions without manually checking the form responses.
 
-## 🔗 Try the Form: ## [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdYpIQp4jZP1aE0jyks2bV0H7xvt37O005p3ynyBwQo9DJLBw/viewform)
+## 🔗 Try the Form: [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdYpIQp4jZP1aE0jyks2bV0H7xvt37O005p3ynyBwQo9DJLBw/viewform)
 
 
 ## ⚙️ Tools & Technologies
@@ -37,4 +37,4 @@ This project shows how automation tools like Zapier can simplify repetitive task
 
 ---
 
-⭐ If you found this project useful, feel free to explore and try the form!
+ If you found this project useful, feel free to explore and try the form!
